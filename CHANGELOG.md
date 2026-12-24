@@ -2,6 +2,7 @@
 
 ## 0.51.1 - Unreleased
 
+- Calendar: do not report a clean "no conflicts" result when Google could not read a calendar. Known overlaps are still printed, and the command exits with an error. Thanks @SebTardif.
 - Docs: anchor comments to body text or a UTF-16 range with `docs comments add --at` or `--range`, optionally targeting a tab or assigning the comment. (#1159) Thanks @ignacioreyna.
 - Auth: compare seven Docs, Sheets and Drive operations with local command rules and recorded OAuth scopes offline using `auth check-operation`. (#1234) Thanks @ryo-touch.
 - Safety profiles: use optional `denied-values` rules to block specific flag values before a command runs. Existing presets are unchanged. (#1263) Thanks @bautrey.
